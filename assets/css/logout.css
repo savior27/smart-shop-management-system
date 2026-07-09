@@ -1,0 +1,64 @@
+/* assets/css/logout.css */
+
+.logout-page {
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    min-height: calc(100vh - 66px);
+    padding: 20px;
+}
+
+.logout-card {
+    background: var(--c-card-bg); 
+    border-radius: var(--radius-lg); 
+    padding: 50px 40px;
+    text-align: center; 
+    max-width: 420px; 
+    width: 100%;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--c-border);
+}
+
+.logout-icon {
+    width: 70px; 
+    height: 70px; 
+    border-radius: 50%; 
+    background: rgba(37, 99, 235, 0.1);
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    margin: 0 auto 24px;
+}
+.logout-icon svg {
+    width: 32px; 
+    height: 32px;
+    fill: none; 
+    stroke: var(--c-primary); 
+    stroke-width: 2;
+    stroke-linecap: round; 
+    stroke-linejoin: round;
+}
+
+.logout-card h1 { 
+    font-size: 22px; 
+    margin-bottom: 10px; 
+}
+
+.logout-card p { 
+    color: var(--c-text-muted); 
+    font-size: 14px; 
+    margin-bottom: 28px; 
+}
+
+.logout-actions {
+    display: flex; 
+    gap: 12px; 
+    justify-content: center; 
+    margin-bottom: 20px;
+}
+
+.redirect-note {
+    font-size: 12px; 
+    color: var(--c-text-muted); 
+    margin-bottom: 0 !important;
+}

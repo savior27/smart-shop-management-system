@@ -1,0 +1,122 @@
+/* assets/css/about.css */
+
+.about-page { 
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding: 0 20px 60px; 
+}
+
+.about-hero {
+    text-align: center; 
+    padding: 60px 20px 40px;
+}
+
+.about-hero h1 { 
+    font-size: 34px; 
+    margin-bottom: 12px; 
+    color: var(--c-text-main);
+}
+
+.about-hero p { 
+    color: var(--c-text-muted); 
+    font-size: 16px; 
+    max-width: 600px; 
+    margin: 0 auto; 
+}
+
+.about-story { 
+    margin-bottom: 50px; 
+    text-align: center; 
+}
+
+.about-story h2 { 
+    font-size: 24px; 
+    margin-bottom: 16px; 
+}
+
+.about-story p { 
+    color: var(--c-text-main); 
+    line-height: 1.7; 
+    max-width: 750px; 
+    margin: 0 auto; 
+}
+
+.about-stats {
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    background: var(--c-header-bg); 
+    border-radius: var(--radius-lg); 
+    padding: 36px 20px; 
+    margin-bottom: 60px;
+}
+
+.stat-box { 
+    text-align: center; 
+    color: var(--c-header-text); 
+}
+
+.stat-box h3 { 
+    font-size: 26px; 
+    color: var(--c-primary); 
+    margin-bottom: 6px; 
+}
+
+.stat-box p { 
+    font-size: 14px; 
+    color: rgba(255,255,255,0.7); 
+}
+
+.about-values h2 { 
+    text-align: center; 
+    font-size: 24px; 
+    margin-bottom: 30px; 
+}
+
+.values-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 24px; 
+}
+
+.value-card {
+    background: var(--c-card-bg); 
+    border-radius: var(--radius-lg); 
+    padding: 30px 20px; 
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--c-border);
+    transition: transform var(--transition-normal);
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.value-icon { 
+    font-size: 32px; 
+    margin-bottom: 12px;
+    color: var(--c-primary); 
+}
+
+.value-card h3 { 
+    font-size: 17px; 
+    margin-bottom: 8px; 
+}
+
+.value-card p { 
+    color: var(--c-text-muted); 
+    font-size: 14px; 
+}
+
+@media (max-width: 700px) {
+    .about-stats, .values-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+@media (max-width: 480px) {
+    .about-stats, .values-grid { 
+        grid-template-columns: 1fr; 
+    }
+}

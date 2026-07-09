@@ -1,0 +1,5 @@
+# Block direct web access to admin include files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^includes/ - [F,L]
+</IfModule>

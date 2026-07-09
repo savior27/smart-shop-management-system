@@ -1,0 +1,71 @@
+/* assets/css/categories.css */
+
+.categories-page { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 40px 20px; 
+}
+
+.page-heading { 
+    text-align: center; 
+    margin-bottom: 40px; 
+}
+.page-heading h1 { 
+    font-size: 32px; 
+    margin-bottom: 8px; 
+}
+.page-heading p { 
+    color: var(--c-text-muted); 
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.category-card {
+    background: var(--c-card-bg); 
+    border-radius: var(--radius-lg); 
+    padding: 30px 20px; 
+    text-align: center;
+    text-decoration: none; 
+    color: var(--c-text-main);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--c-border);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--c-primary);
+}
+
+.cat-icon {
+    width: 72px; 
+    height: 72px; 
+    border-radius: 50%; 
+    background: var(--c-bg);
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-size: 32px; 
+    margin: 0 auto 16px;
+    color: var(--c-primary);
+    transition: transform var(--transition-fast);
+}
+
+.category-card:hover .cat-icon {
+    transform: scale(1.1);
+}
+
+.category-card h3 { 
+    font-size: 18px; 
+    margin-bottom: 6px; 
+}
+
+.category-card p { 
+    color: var(--c-text-muted); 
+    font-size: 14px; 
+}

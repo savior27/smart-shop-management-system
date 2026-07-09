@@ -1,0 +1,84 @@
+/* cart-animation.css */
+
+.flying-cart-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    /* Move X linearly to end point */
+    animation: flyX 0.8s cubic-bezier(0.2, 0.6, 0.4, 1) forwards;
+}
+
+.flying-cart-item {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    /* Move Y with ease-in to create the arc, and shrink */
+    animation: flyY 0.8s cubic-bezier(0.6, -0.2, 0.8, 0.6) forwards, shrink 0.8s cubic-bezier(0.1, 0, 0.9, 1) forwards;
+    /* Offset the image so its center is exactly at startX, startY */
+    transform-origin: center center;
+    margin-left: -60px;
+    margin-top: -60px;
+}
+
+@keyframes flyX {
+    0% { transform: translateX(var(--start-x)); }
+    100% { transform: translateX(var(--end-x)); }
+}
+
+@keyframes flyY {
+    0% { transform: translateY(var(--start-y)); }
+    100% { transform: translateY(var(--end-y)); }
+}
+
+@keyframes shrink {
+    0% { width: 120px; height: 120px; opacity: 1; margin-left: -60px; margin-top: -60px; }
+    50% { opacity: 0.9; }
+    100% { width: 10px; height: 10px; opacity: 0.1; margin-left: -5px; margin-top: -5px; }
+}
+
+/* Cart icon bounce */
+.cart-bounce {
+    animation: cartBounce 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes cartBounce {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.3) translateY(-3px); }
+    100% { transform: scale(1); }
+}
+
+/* Cart badge pop */
+.badge-pop {
+    animation: badgePop 0.3s ease-out;
+}
+
+@keyframes badgePop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.6); background-color: #3b82f6; color: white; }
+    100% { transform: scale(1); }
+}
+
+/* Sparkle effect */
+.cart-sparkle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, rgba(59,130,246,0.8) 0%, rgba(59,130,246,0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: sparkleAnim 0.6s ease-out forwards;
+    z-index: 10;
+}
+
+@keyframes sparkleAnim {
+    0% { width: 0; height: 0; opacity: 1; }
+    50% { width: 80px; height: 80px; opacity: 0.6; }
+    100% { width: 120px; height: 120px; opacity: 0; }
+}
